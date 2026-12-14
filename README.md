@@ -19,3 +19,10 @@ The total inventory value has reached 104.70. Coffee and bread products have bee
 
 ## Outputs
 The outputs are incorporated into the program.
+
+## Running the tests (bonus)
+
+Requires `pytest`:
+
+    pip install pytest
+    pytest
